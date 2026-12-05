@@ -1,7 +1,7 @@
 {
   "plugins": {
     "avante.nvim": {
-      "rev": "c20875d8c2698de8c78d1857653e3c798e5c0d38",
+      "rev": "1e8a205a9fc71927654b66b000d4cbb4cc5b2147",
       "src": "https://github.com/yetone/avante.nvim"
     },
     "base16-nvim": {
@@ -30,7 +30,7 @@
       "src": "https://github.com/neanias/everforest-nvim"
     },
     "fff.nvim": {
-      "rev": "eb584015bb6bb77a3f93e84520a8e47379ab8435",
+      "rev": "00999514be020a3b5236131849c85206681cbf72",
       "src": "https://github.com/dmtrKovalenko/fff.nvim"
     },
     "fidget.nvim": {
