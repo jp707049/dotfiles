@@ -11,5 +11,4 @@ vim.pack.add({
   { src = "https://github.com/saghen/blink.cmp", version = vim.version.range "1.*" },
   { src = "https://github.com/dmtrKovalenko/fff.nvim" },
   { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
-  { src = "https://github.com/MeanderingProgrammer/render-markdown.nvim" },
 })
