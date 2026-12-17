@@ -20,3 +20,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
     end
   end,
 })
+
+vim.api.nvim_create_autocmd({ "FocusGained", "BufEnter", "TermLeave" }, {
+  command = "if mode() != 'c' | checktime | endif",
+})

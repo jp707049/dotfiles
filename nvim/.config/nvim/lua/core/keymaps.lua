@@ -34,3 +34,25 @@ vim.keymap.set("n", "<leader>fb",
   { desc = "LSP Format buffer" }
 )
 
+-- Sidekick / Claude Code
+local cli = require("sidekick.cli")
+
+vim.keymap.set({ "n", "t" }, "<leader>ac", function()
+  cli.toggle({ name = "claude", focus = true })
+end, { desc = "Sidekick: Toggle Claude Code" })
+
+vim.keymap.set("n", "<leader>aa", function()
+  cli.toggle()
+end, { desc = "Sidekick: Toggle CLI" })
+
+vim.keymap.set("n", "<leader>af", function()
+  cli.send({ name = "claude", msg = "{file}" })
+end, { desc = "Sidekick: Send Current File to Claude" })
+
+vim.keymap.set("v", "<leader>as", function()
+  cli.send({ name = "claude", msg = "{selection}" })
+end, { desc = "Sidekick: Send Selection to Claude" })
+
+vim.keymap.set("n", "<leader>ad", function()
+  cli.send({ name = "claude", msg = "{diagnostics}" })
+end, { desc = "Sidekick: Send Diagnostics to Claude" })

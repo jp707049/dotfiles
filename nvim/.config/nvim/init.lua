@@ -1,6 +1,5 @@
 -- Load core configuration
 require("core.options")
-require("core.keymaps")
 require("core.autocmds")
 
 -- Load plugins
@@ -13,3 +12,5 @@ require("plugins.statusline")
 require("plugins.lsp")
 require("plugins.fidget")
 require("plugins.blink")
+require("plugins.sidekick")
+require("core.keymaps")

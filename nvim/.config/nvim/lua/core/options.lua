@@ -54,3 +54,5 @@ vim.opt.laststatus = 3
 
 -- Hide the command-line height when not actively typing a command
 vim.opt.cmdheight = 0
+
+vim.o.autoread = true
